@@ -35,7 +35,7 @@ jobs:
       - name: download artifacts
         uses: actions/download-artifact@v8
         with:
-          name: generated -artifacts
+          name: generated-artifacts
       - name: show downloaded artifacts
         run: ls
 
