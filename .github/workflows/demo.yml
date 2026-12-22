@@ -32,5 +32,12 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     steps:
+      - name: download artifacts
+        uses: actions/download-artifact@v8
+        with:
+          name: generated -artifacts
+      - name: show downloaded artifacts
+        run: ls
+
       - name: Deploy
         run: echo "Deploying..."
